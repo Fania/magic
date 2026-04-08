@@ -1,6 +1,6 @@
 {
   "name": "magic",
-  "version": "3.1.13",
+  "version": "3.1.14",
   "description": "A magic square page.",
   "main": "server",
   "repository": "http://github.com/fania/magic",
@@ -20,21 +20,22 @@
     "@hint/parser-html": "^3.1.2",
     "@hint/parser-javascript": "^3.1.22",
     "@hint/parser-manifest": "^2.3.16",
-    "axios": "^0.21.1",
+    "axios": "^1.13.4",
     "chokidar": "^3.5.1",
     "circular-json": "^0.5.9",
     "compression": "^1.7.4",
-    "create-hintrc": "^4.0.5",
+    "create-hintrc": "^3.0.3",
     "dom-parser": "^0.1.6",
     "dotenv": "^8.2.0",
     "express": "^4.17.1",
     "express-minify": "^1.0.0",
     "lodash": "^4.17.21",
     "nunjucks": "^3.2.3",
-    "puppeteer": "^19.6.2",
+    "puppeteer": "^24.36.1",
     "randomcolor": "^0.6.2",
     "svg-path-bounding-box": "^1.0.4",
-    "svg-path-properties": "^1.0.11"
+    "svg-path-properties": "^1.0.11",
+    "three": "^0.182.0"
   },
   "hintConfig": {
     "connector": {

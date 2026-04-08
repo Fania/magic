@@ -1,6 +1,6 @@
 'use strict';
 
-const cacheName = 'magic-v3.1.13';
+const cacheName = 'magic-v3.1.14';
 
 
 const precacheResources = [
