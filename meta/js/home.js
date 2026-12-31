@@ -3,7 +3,7 @@
 navigator.serviceWorker.register('sw.js');
 
 
-const CACHE = 'magic-v3.2.2';
+const CACHE = 'magic-v3.2.3';
 
 
 let rID;

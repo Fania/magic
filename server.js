@@ -38,7 +38,7 @@ const gallery = require('./lib/gallery.js')
 
 // START THE SERVER
 app.listen(3001, () => {
-	console.log('Magic Squares Version 3.2.2')
+	console.log('Magic Squares Version 3.2.3')
 	console.log('Running on http://localhost:3001')
 })
 
@@ -117,7 +117,7 @@ app.post('/contribute', async (req, res) => {
 // TODO add http://localhost to cors ?
 // NEW - Add CORS headers - see https://enable-cors.org/server_expressjs.html
 app.use( (req, res, next) => {
-  res.header('Access-Control-Allow-Origin', 'https://magic.fania.eu')
+  res.header('Access-Control-Allow-Origin', 'https://squares.cubelife.org')
   res.header('Access-Control-Allow-Headers', 
              'Origin, X-Requested-With, Content-Type, Accept, ETag')
   // res.header('Access-Control-Expose-Headers', 'ETag')
