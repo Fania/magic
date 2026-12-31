@@ -91,6 +91,7 @@ Run with `node server`.
 
 ## Done
 
+- [x] fixed vertical centering
 - [x] anim radio buttons not correct after making changes?
 - [x] reset button triggering animations?
 - [x] mobile and tablet screens have extra height between rows?

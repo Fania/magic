@@ -38,7 +38,7 @@ const gallery = require('./lib/gallery.js')
 
 // START THE SERVER
 app.listen(3001, () => {
-	console.log('Magic Squares Version 3.2.4')
+	console.log('Magic Squares Version 3.2.5')
 	console.log('Running on http://localhost:3001')
 })
 
